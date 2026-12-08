@@ -152,6 +152,7 @@ Then add the repository root to `PYTHONPATH` before importing `tilelang`, for ex
 
 ```bash
 export PYTHONPATH=/path/to/tilelang:$PYTHONPATH
+pip install -r requirements.txt
 python -c "import tilelang; print(tilelang.__version__)"
 ```
 
